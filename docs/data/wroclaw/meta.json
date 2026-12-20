@@ -1,9 +1,9 @@
 {
   "city": "wroclaw",
   "city_name": "Wrocław",
-  "last_run": "2026-12-20T01:03:01Z",
+  "last_run": "2026-12-20T06:27:10Z",
   "first_run": "2026-10-13T21:21:33Z",
-  "finished": "2026-12-20T01:19:09Z",
+  "finished": "2026-12-20T06:50:21Z",
   "drop_after_days": 14,
   "enabled_deals": [
     "sprzedaz",
@@ -15,43 +15,43 @@
       "label": "Kupno",
       "file": "sprzedaz.json",
       "first_run": "2026-10-13T21:21:33Z",
-      "last_run": "2026-12-20T01:03:01Z",
-      "total": 20372,
-      "active": 14386,
-      "dup_groups": 3043,
+      "last_run": "2026-12-20T06:27:10Z",
+      "total": 20224,
+      "active": 17805,
+      "dup_groups": 3029,
       "geo": {
-        "brak": 301,
-        "dokładna": 7320,
-        "dzielnica": 756,
-        "osiedle": 1574,
-        "ulica": 10421
+        "brak": 302,
+        "dokładna": 7352,
+        "dzielnica": 754,
+        "osiedle": 1566,
+        "ulica": 10250
       },
       "sources": {
         "domiporta": {
-          "count": 2984,
-          "duration_s": 216.8,
-          "last_run": "2026-12-20T01:06:38Z",
+          "count": 2947,
+          "duration_s": 208.3,
+          "last_run": "2026-12-20T06:30:39Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:06:38Z",
+          "last_ok": "2026-12-20T06:30:39Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "gratka": {
-          "count": 2895,
-          "duration_s": 715.2,
-          "last_run": "2026-12-20T01:14:56Z",
+          "count": 6538,
+          "duration_s": 1198.6,
+          "last_run": "2026-12-20T06:47:09Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:14:56Z",
+          "last_ok": "2026-12-20T06:47:09Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "nieruchomosci_online": {
-          "count": 4823,
-          "duration_s": 344.1,
-          "last_run": "2026-12-20T01:08:45Z",
+          "count": 4822,
+          "duration_s": 327.9,
+          "last_run": "2026-12-20T06:32:38Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:08:45Z",
+          "last_ok": "2026-12-20T06:32:38Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "olx": {
@@ -67,11 +67,11 @@
         },
         "otodom": {
           "count": 574,
-          "duration_s": 47.4,
-          "last_run": "2026-12-20T01:03:49Z",
+          "duration_s": 40.4,
+          "last_run": "2026-12-20T06:27:51Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:03:49Z",
+          "last_ok": "2026-12-20T06:27:51Z",
           "first_ok": "2026-10-13T21:21:33Z"
         }
       }
@@ -80,43 +80,43 @@
       "label": "Wynajem",
       "file": "wynajem.json",
       "first_run": "2026-10-14T09:56:12Z",
-      "last_run": "2026-12-20T01:03:01Z",
-      "total": 8656,
-      "active": 7820,
-      "dup_groups": 1057,
+      "last_run": "2026-12-20T06:27:10Z",
+      "total": 8596,
+      "active": 7740,
+      "dup_groups": 1058,
       "geo": {
-        "brak": 34,
+        "brak": 35,
         "dokładna": 2668,
-        "dzielnica": 116,
-        "osiedle": 487,
-        "ulica": 5351
+        "dzielnica": 114,
+        "osiedle": 480,
+        "ulica": 5299
       },
       "sources": {
         "domiporta": {
-          "count": 616,
-          "duration_s": 37.7,
-          "last_run": "2026-12-20T01:07:19Z",
+          "count": 598,
+          "duration_s": 42.8,
+          "last_run": "2026-12-20T06:31:24Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:07:19Z",
+          "last_ok": "2026-12-20T06:31:24Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "gratka": {
-          "count": 0,
-          "duration_s": 164.6,
-          "last_run": "2026-12-20T01:17:44Z",
-          "status": "error",
-          "error": "RuntimeError: gratka: nie udało się pobrać 1. strony (wynajem) https://gratka.pl/nieruchomosci/mieszkania/wroclaw/wynajem?cena-calkowita:min=1000&cena-calkowita:max=8000&powierzchnia-w-m2:min=15: HTTPSConnectionPool(host='gratka.pl', port=443): Max retries exceeded with url: /nieruchomosci/mieszkania/wroclaw/wynajem?cena-calkowita:min=1000&cena-calkowita:max=8000&powierzchnia-w-m2:min=15 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='gratka.pl', port=443): Read timed out. (read timeout=3",
-          "last_ok": "2026-12-19T21:46:41Z",
+          "count": 1053,
+          "duration_s": 168.1,
+          "last_run": "2026-12-20T06:50:00Z",
+          "status": "ok",
+          "error": null,
+          "last_ok": "2026-12-20T06:50:00Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "nieruchomosci_online": {
           "count": 1266,
-          "duration_s": 86.8,
-          "last_run": "2026-12-20T01:10:15Z",
+          "duration_s": 86.2,
+          "last_run": "2026-12-20T06:34:07Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:10:15Z",
+          "last_ok": "2026-12-20T06:34:07Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "olx": {
@@ -131,12 +131,12 @@
           "first_ok": "2026-10-14T09:56:12Z"
         },
         "otodom": {
-          "count": 557,
-          "duration_s": 38.8,
-          "last_run": "2026-12-20T01:04:30Z",
+          "count": 552,
+          "duration_s": 36.1,
+          "last_run": "2026-12-20T06:28:30Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:04:30Z",
+          "last_ok": "2026-12-20T06:28:30Z",
           "first_ok": "2026-10-14T10:18:10Z"
         }
       }
@@ -145,32 +145,32 @@
       "label": "Pokoje",
       "file": "pokoj.json",
       "first_run": "2026-10-14T09:56:12Z",
-      "last_run": "2026-12-20T01:03:01Z",
-      "total": 830,
-      "active": 684,
+      "last_run": "2026-12-20T06:27:10Z",
+      "total": 828,
+      "active": 681,
       "dup_groups": 4,
       "geo": {
         "dokładna": 574,
         "osiedle": 14,
-        "ulica": 242
+        "ulica": 240
       },
       "sources": {
         "gratka": {
-          "count": 19,
-          "duration_s": 68.8,
-          "last_run": "2026-12-20T01:18:56Z",
+          "count": 18,
+          "duration_s": 4.3,
+          "last_run": "2026-12-20T06:50:07Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:18:56Z",
+          "last_ok": "2026-12-20T06:50:07Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "nieruchomosci_online": {
           "count": 24,
-          "duration_s": 4.1,
-          "last_run": "2026-12-20T01:10:22Z",
+          "duration_s": 3.9,
+          "last_run": "2026-12-20T06:34:14Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:10:22Z",
+          "last_ok": "2026-12-20T06:34:14Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "olx": {
@@ -186,11 +186,11 @@
         },
         "otodom": {
           "count": 96,
-          "duration_s": 6.4,
-          "last_run": "2026-12-20T01:04:40Z",
+          "duration_s": 5.3,
+          "last_run": "2026-12-20T06:28:38Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-20T01:04:40Z",
+          "last_ok": "2026-12-20T06:28:38Z",
           "first_ok": "2026-10-14T10:18:10Z"
         }
       }
