@@ -1,9 +1,9 @@
 {
   "city": "wroclaw",
   "city_name": "Wrocław",
-  "last_run": "2026-12-22T01:29:51Z",
+  "last_run": "2026-12-22T08:59:49Z",
   "first_run": "2026-10-13T21:21:33Z",
-  "finished": "2026-12-22T01:53:11Z",
+  "finished": "2026-12-22T09:23:07Z",
   "drop_after_days": 14,
   "enabled_deals": [
     "sprzedaz",
@@ -15,42 +15,42 @@
       "label": "Kupno",
       "file": "sprzedaz.json",
       "first_run": "2026-10-13T21:21:33Z",
-      "last_run": "2026-12-22T01:29:51Z",
-      "total": 20418,
-      "active": 17645,
-      "dup_groups": 3088,
+      "last_run": "2026-12-22T08:59:49Z",
+      "total": 20433,
+      "active": 17685,
+      "dup_groups": 3081,
       "geo": {
         "brak": 302,
-        "dokładna": 7424,
-        "dzielnica": 767,
-        "osiedle": 1623,
-        "ulica": 10302
+        "dokładna": 7473,
+        "dzielnica": 775,
+        "osiedle": 1619,
+        "ulica": 10264
       },
       "sources": {
         "domiporta": {
-          "count": 2875,
-          "duration_s": 217.5,
-          "last_run": "2026-12-22T01:33:28Z",
+          "count": 2921,
+          "duration_s": 226.5,
+          "last_run": "2026-12-22T09:03:35Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-22T01:33:28Z",
+          "last_ok": "2026-12-22T09:03:35Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "gratka": {
-          "count": 6493,
-          "duration_s": 1210.3,
-          "last_run": "2026-12-22T01:50:01Z",
+          "count": 6531,
+          "duration_s": 1221.2,
+          "last_run": "2026-12-22T09:20:10Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-22T01:50:01Z",
+          "last_ok": "2026-12-22T09:20:10Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "nieruchomosci_online": {
-          "count": 4781,
-          "duration_s": 337.6,
-          "last_run": "2026-12-22T01:35:29Z",
-          "status": "ok",
-          "error": null,
+          "count": 0,
+          "duration_s": 132.3,
+          "last_run": "2026-12-22T09:02:01Z",
+          "status": "error",
+          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (sprzedaz): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,mieszkanie,sprzedaz,,Wroc%C5%82aw,,,,200000-1500000,20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7f3e78edb500>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
           "last_ok": "2026-12-22T01:35:29Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
@@ -61,17 +61,17 @@
           "via": "komputer",
           "scraped_at": "2026-12-21T01:15:41Z",
           "status": "stale",
-          "error": "dane z komputera sprzed 24 godz. (pobiera je komputer, gdy jest włączony)",
+          "error": "dane z komputera sprzed 31 godz. (pobiera je komputer, gdy jest włączony)",
           "last_ok": "2026-12-21T01:15:41Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "otodom": {
           "count": 574,
-          "duration_s": 39.3,
-          "last_run": "2026-12-22T01:30:30Z",
+          "duration_s": 49.4,
+          "last_run": "2026-12-22T09:00:38Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-22T01:30:30Z",
+          "last_ok": "2026-12-22T09:00:38Z",
           "first_ok": "2026-10-13T21:21:33Z"
         }
       }
@@ -80,42 +80,42 @@
       "label": "Wynajem",
       "file": "wynajem.json",
       "first_run": "2026-10-14T09:56:12Z",
-      "last_run": "2026-12-22T01:29:51Z",
-      "total": 8598,
-      "active": 7493,
-      "dup_groups": 1070,
+      "last_run": "2026-12-22T08:59:49Z",
+      "total": 8512,
+      "active": 7402,
+      "dup_groups": 1069,
       "geo": {
         "brak": 36,
         "dokładna": 2796,
-        "dzielnica": 115,
-        "osiedle": 456,
-        "ulica": 5195
+        "dzielnica": 113,
+        "osiedle": 447,
+        "ulica": 5120
       },
       "sources": {
         "domiporta": {
-          "count": 596,
-          "duration_s": 42.2,
-          "last_run": "2026-12-22T01:34:14Z",
+          "count": 593,
+          "duration_s": 39.8,
+          "last_run": "2026-12-22T09:04:18Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-22T01:34:14Z",
+          "last_ok": "2026-12-22T09:04:18Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "gratka": {
-          "count": 1054,
-          "duration_s": 171.3,
-          "last_run": "2026-12-22T01:52:56Z",
+          "count": 1052,
+          "duration_s": 158.6,
+          "last_run": "2026-12-22T09:22:51Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-22T01:52:56Z",
+          "last_ok": "2026-12-22T09:22:51Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "nieruchomosci_online": {
-          "count": 1262,
-          "duration_s": 91.3,
-          "last_run": "2026-12-22T01:37:03Z",
-          "status": "ok",
-          "error": null,
+          "count": 0,
+          "duration_s": 132.1,
+          "last_run": "2026-12-22T09:04:16Z",
+          "status": "error",
+          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (wynajem): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,mieszkanie,wynajem,,Wroc%C5%82aw,,,,1000-8000,15 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7f3e78943470>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
           "last_ok": "2026-12-22T01:37:03Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
@@ -126,17 +126,17 @@
           "via": "komputer",
           "scraped_at": "2026-12-21T01:18:11Z",
           "status": "stale",
-          "error": "dane z komputera sprzed 24 godz. (pobiera je komputer, gdy jest włączony)",
+          "error": "dane z komputera sprzed 31 godz. (pobiera je komputer, gdy jest włączony)",
           "last_ok": "2026-12-21T01:18:11Z",
           "first_ok": "2026-10-14T09:56:12Z"
         },
         "otodom": {
-          "count": 505,
-          "duration_s": 32.7,
-          "last_run": "2026-12-22T01:31:06Z",
+          "count": 568,
+          "duration_s": 36.4,
+          "last_run": "2026-12-22T09:01:17Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-22T01:31:06Z",
+          "last_ok": "2026-12-22T09:01:17Z",
           "first_ok": "2026-10-14T10:18:10Z"
         }
       }
@@ -145,31 +145,31 @@
       "label": "Pokoje",
       "file": "pokoj.json",
       "first_run": "2026-10-14T09:56:12Z",
-      "last_run": "2026-12-22T01:29:51Z",
-      "total": 871,
-      "active": 653,
+      "last_run": "2026-12-22T08:59:49Z",
+      "total": 870,
+      "active": 652,
       "dup_groups": 4,
       "geo": {
         "dokładna": 620,
         "osiedle": 14,
-        "ulica": 237
+        "ulica": 236
       },
       "sources": {
         "gratka": {
           "count": 18,
-          "duration_s": 3.4,
-          "last_run": "2026-12-22T01:53:02Z",
+          "duration_s": 2.5,
+          "last_run": "2026-12-22T09:22:57Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-22T01:53:02Z",
+          "last_ok": "2026-12-22T09:22:57Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "nieruchomosci_online": {
-          "count": 22,
-          "duration_s": 4.4,
-          "last_run": "2026-12-22T01:37:10Z",
-          "status": "ok",
-          "error": null,
+          "count": 0,
+          "duration_s": 132.3,
+          "last_run": "2026-12-22T09:06:31Z",
+          "status": "error",
+          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (pokoj): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,pokoj,wynajem,,Wroc%C5%82aw,,,,300-3000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7f3e783ee720>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
           "last_ok": "2026-12-22T01:37:10Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
@@ -180,17 +180,17 @@
           "via": "komputer",
           "scraped_at": "2026-12-21T01:19:10Z",
           "status": "stale",
-          "error": "dane z komputera sprzed 24 godz. (pobiera je komputer, gdy jest włączony)",
+          "error": "dane z komputera sprzed 31 godz. (pobiera je komputer, gdy jest włączony)",
           "last_ok": "2026-12-21T01:19:10Z",
           "first_ok": "2026-10-14T09:56:12Z"
         },
         "otodom": {
-          "count": 93,
-          "duration_s": 4.9,
-          "last_run": "2026-12-22T01:31:14Z",
+          "count": 92,
+          "duration_s": 7.2,
+          "last_run": "2026-12-22T09:01:28Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-22T01:31:14Z",
+          "last_ok": "2026-12-22T09:01:28Z",
           "first_ok": "2026-10-14T10:18:10Z"
         }
       }
