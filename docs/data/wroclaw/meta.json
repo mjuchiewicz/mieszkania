@@ -1,9 +1,9 @@
 {
   "city": "wroclaw",
   "city_name": "Wrocław",
-  "last_run": "2026-12-23T02:28:02Z",
+  "last_run": "2026-12-23T10:13:42Z",
   "first_run": "2026-10-13T21:21:33Z",
-  "finished": "2026-12-23T02:52:51Z",
+  "finished": "2026-12-23T10:38:32Z",
   "drop_after_days": 14,
   "enabled_deals": [
     "sprzedaz",
@@ -15,63 +15,63 @@
       "label": "Kupno",
       "file": "sprzedaz.json",
       "first_run": "2026-10-13T21:21:33Z",
-      "last_run": "2026-12-23T02:28:02Z",
-      "total": 20565,
-      "active": 17702,
-      "dup_groups": 3099,
+      "last_run": "2026-12-23T10:13:42Z",
+      "total": 20256,
+      "active": 17355,
+      "dup_groups": 3068,
       "geo": {
-        "brak": 306,
-        "dokładna": 7501,
-        "dzielnica": 785,
-        "osiedle": 1631,
-        "ulica": 10342
+        "brak": 214,
+        "dokładna": 7505,
+        "dzielnica": 783,
+        "osiedle": 1594,
+        "ulica": 10160
       },
       "sources": {
         "domiporta": {
-          "count": 2933,
-          "duration_s": 231.2,
-          "last_run": "2026-12-23T02:31:53Z",
+          "count": 2905,
+          "duration_s": 227.3,
+          "last_run": "2026-12-23T10:17:30Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-23T02:31:53Z",
+          "last_ok": "2026-12-23T10:17:30Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "gratka": {
-          "count": 6524,
-          "duration_s": 1293.0,
-          "last_run": "2026-12-23T02:49:35Z",
+          "count": 6518,
+          "duration_s": 1299.8,
+          "last_run": "2026-12-23T10:35:22Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-23T02:49:35Z",
+          "last_ok": "2026-12-23T10:35:22Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "nieruchomosci_online": {
           "count": 0,
           "duration_s": 132.3,
-          "last_run": "2026-12-23T02:30:14Z",
+          "last_run": "2026-12-23T10:15:55Z",
           "status": "error",
-          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (sprzedaz): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,mieszkanie,sprzedaz,,Wroc%C5%82aw,,,,200000-1500000,20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7ff792f2c8c0>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
+          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (sprzedaz): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,mieszkanie,sprzedaz,,Wroc%C5%82aw,,,,200000-1500000,20 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7fc34666ae10>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
           "last_ok": "2026-12-22T22:08:34Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "olx": {
-          "count": 122,
+          "count": 0,
           "duration_s": 133.6,
           "last_run": "2026-12-22T23:25:23Z",
           "via": "komputer",
           "scraped_at": "2026-12-22T23:25:23Z",
-          "status": "ok",
-          "error": null,
+          "status": "stale",
+          "error": "dane z komputera sprzed 10 godz. (pobiera je komputer, gdy jest włączony)",
           "last_ok": "2026-12-22T23:25:23Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "otodom": {
           "count": 574,
-          "duration_s": 38.6,
-          "last_run": "2026-12-23T02:28:40Z",
+          "duration_s": 38.3,
+          "last_run": "2026-12-23T10:14:21Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-23T02:28:40Z",
+          "last_ok": "2026-12-23T10:14:21Z",
           "first_ok": "2026-10-13T21:21:33Z"
         }
       }
@@ -80,63 +80,63 @@
       "label": "Wynajem",
       "file": "wynajem.json",
       "first_run": "2026-10-14T09:56:12Z",
-      "last_run": "2026-12-23T02:28:02Z",
-      "total": 8507,
-      "active": 7240,
+      "last_run": "2026-12-23T10:13:42Z",
+      "total": 8413,
+      "active": 7143,
       "dup_groups": 1074,
       "geo": {
         "brak": 37,
-        "dokładna": 2858,
-        "dzielnica": 111,
-        "osiedle": 443,
-        "ulica": 5058
+        "dokładna": 2861,
+        "dzielnica": 112,
+        "osiedle": 432,
+        "ulica": 4971
       },
       "sources": {
         "domiporta": {
-          "count": 587,
-          "duration_s": 41.4,
-          "last_run": "2026-12-23T02:32:38Z",
+          "count": 589,
+          "duration_s": 41.3,
+          "last_run": "2026-12-23T10:18:14Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-23T02:32:38Z",
+          "last_ok": "2026-12-23T10:18:14Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "gratka": {
           "count": 1041,
-          "duration_s": 176.9,
-          "last_run": "2026-12-23T02:52:35Z",
+          "duration_s": 170.1,
+          "last_run": "2026-12-23T10:38:15Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-23T02:52:35Z",
+          "last_ok": "2026-12-23T10:38:15Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "nieruchomosci_online": {
           "count": 0,
           "duration_s": 132.1,
-          "last_run": "2026-12-23T02:32:29Z",
+          "last_run": "2026-12-23T10:18:10Z",
           "status": "error",
-          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (wynajem): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,mieszkanie,wynajem,,Wroc%C5%82aw,,,,1000-8000,15 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7ff7a084e7b0>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
+          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (wynajem): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,mieszkanie,wynajem,,Wroc%C5%82aw,,,,1000-8000,15 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7fc345eac770>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
           "last_ok": "2026-12-22T22:10:09Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "olx": {
-          "count": 1029,
+          "count": 0,
           "duration_s": 151.4,
           "last_run": "2026-12-22T23:27:57Z",
           "via": "komputer",
           "scraped_at": "2026-12-22T23:27:57Z",
-          "status": "ok",
-          "error": null,
+          "status": "stale",
+          "error": "dane z komputera sprzed 10 godz. (pobiera je komputer, gdy jest włączony)",
           "last_ok": "2026-12-22T23:27:57Z",
           "first_ok": "2026-10-14T09:56:12Z"
         },
         "otodom": {
-          "count": 562,
-          "duration_s": 32.8,
-          "last_run": "2026-12-23T02:29:16Z",
+          "count": 567,
+          "duration_s": 38.0,
+          "last_run": "2026-12-23T10:15:02Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-23T02:29:16Z",
+          "last_ok": "2026-12-23T10:15:02Z",
           "first_ok": "2026-10-14T10:18:10Z"
         }
       }
@@ -145,52 +145,52 @@
       "label": "Pokoje",
       "file": "pokoj.json",
       "first_run": "2026-10-14T09:56:12Z",
-      "last_run": "2026-12-23T02:28:02Z",
-      "total": 899,
-      "active": 641,
+      "last_run": "2026-12-23T10:13:42Z",
+      "total": 894,
+      "active": 636,
       "dup_groups": 4,
       "geo": {
         "dokładna": 648,
         "osiedle": 14,
-        "ulica": 237
+        "ulica": 232
       },
       "sources": {
         "gratka": {
           "count": 17,
-          "duration_s": 3.1,
-          "last_run": "2026-12-23T02:52:41Z",
+          "duration_s": 3.7,
+          "last_run": "2026-12-23T10:38:22Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-23T02:52:41Z",
+          "last_ok": "2026-12-23T10:38:22Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "nieruchomosci_online": {
           "count": 0,
           "duration_s": 132.3,
-          "last_run": "2026-12-23T02:34:45Z",
+          "last_run": "2026-12-23T10:20:25Z",
           "status": "error",
-          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (pokoj): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,pokoj,wynajem,,Wroc%C5%82aw,,,,300-3000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7ff7a07953a0>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
+          "error": "RuntimeError: nieruchomosci_online: nie udało się pobrać 1. strony (pokoj): HTTPSConnectionPool(host='wroclaw.nieruchomosci-online.pl', port=443): Max retries exceeded with url: /szukaj.html?3,pokoj,wynajem,,Wroc%C5%82aw,,,,300-3000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wroclaw.nieruchomosci-online.pl', port=443) at 0x7fc346808ef0>, 'Connection to wroclaw.nieruchomosci-online.pl timed out. (connect timeout=30)'))",
           "last_ok": "2026-12-22T22:10:16Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "olx": {
-          "count": 395,
+          "count": 0,
           "duration_s": 57.4,
           "last_run": "2026-12-22T23:28:58Z",
           "via": "komputer",
           "scraped_at": "2026-12-22T23:28:58Z",
-          "status": "ok",
-          "error": null,
+          "status": "stale",
+          "error": "dane z komputera sprzed 10 godz. (pobiera je komputer, gdy jest włączony)",
           "last_ok": "2026-12-22T23:28:58Z",
           "first_ok": "2026-10-14T09:56:12Z"
         },
         "otodom": {
           "count": 90,
-          "duration_s": 5.8,
-          "last_run": "2026-12-23T02:29:25Z",
+          "duration_s": 6.5,
+          "last_run": "2026-12-23T10:15:11Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-23T02:29:25Z",
+          "last_ok": "2026-12-23T10:15:11Z",
           "first_ok": "2026-10-14T10:18:10Z"
         }
       }
