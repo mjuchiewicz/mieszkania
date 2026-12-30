@@ -1,9 +1,9 @@
 {
   "city": "wroclaw",
   "city_name": "Wrocław",
-  "last_run": "2026-12-30T07:58:01Z",
+  "last_run": "2026-12-30T16:49:40Z",
   "first_run": "2026-10-13T21:21:33Z",
-  "finished": "2026-12-30T08:19:48Z",
+  "finished": "2026-12-30T17:10:53Z",
   "drop_after_days": 14,
   "enabled_deals": [
     "sprzedaz",
@@ -15,43 +15,43 @@
       "label": "Kupno",
       "file": "sprzedaz.json",
       "first_run": "2026-10-13T21:21:33Z",
-      "last_run": "2026-12-30T07:58:01Z",
-      "total": 19605,
-      "active": 16805,
-      "dup_groups": 2972,
+      "last_run": "2026-12-30T16:49:40Z",
+      "total": 19802,
+      "active": 16890,
+      "dup_groups": 3019,
       "geo": {
-        "brak": 209,
-        "dokładna": 7351,
-        "dzielnica": 833,
-        "osiedle": 1571,
-        "ulica": 9641
+        "brak": 210,
+        "dokładna": 7385,
+        "dzielnica": 841,
+        "osiedle": 1594,
+        "ulica": 9772
       },
       "sources": {
         "domiporta": {
-          "count": 2900,
-          "duration_s": 214.3,
-          "last_run": "2026-12-30T08:01:36Z",
+          "count": 2901,
+          "duration_s": 210.4,
+          "last_run": "2026-12-30T16:53:10Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T08:01:36Z",
+          "last_ok": "2026-12-30T16:53:10Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "gratka": {
-          "count": 6324,
-          "duration_s": 1133.0,
-          "last_run": "2026-12-30T08:16:54Z",
+          "count": 6326,
+          "duration_s": 1092.9,
+          "last_run": "2026-12-30T17:07:53Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T08:16:54Z",
+          "last_ok": "2026-12-30T17:07:53Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "nieruchomosci_online": {
-          "count": 4695,
-          "duration_s": 333.7,
-          "last_run": "2026-12-30T08:03:35Z",
+          "count": 4694,
+          "duration_s": 333.1,
+          "last_run": "2026-12-30T16:55:13Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T08:03:35Z",
+          "last_ok": "2026-12-30T16:55:13Z",
           "first_ok": "2026-10-13T21:21:33Z"
         },
         "olx": {
@@ -67,11 +67,11 @@
         },
         "otodom": {
           "count": 577,
-          "duration_s": 40.5,
-          "last_run": "2026-12-30T07:58:42Z",
+          "duration_s": 37.7,
+          "last_run": "2026-12-30T16:50:18Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T07:58:42Z",
+          "last_ok": "2026-12-30T16:50:18Z",
           "first_ok": "2026-10-13T21:21:33Z"
         }
       }
@@ -80,43 +80,43 @@
       "label": "Wynajem",
       "file": "wynajem.json",
       "first_run": "2026-10-14T09:56:12Z",
-      "last_run": "2026-12-30T07:58:01Z",
-      "total": 8024,
-      "active": 6909,
-      "dup_groups": 1020,
+      "last_run": "2026-12-30T16:49:40Z",
+      "total": 8099,
+      "active": 6941,
+      "dup_groups": 1034,
       "geo": {
         "brak": 35,
-        "dokładna": 2810,
-        "dzielnica": 100,
-        "osiedle": 410,
-        "ulica": 4669
+        "dokładna": 2826,
+        "dzielnica": 101,
+        "osiedle": 417,
+        "ulica": 4720
       },
       "sources": {
         "domiporta": {
           "count": 570,
-          "duration_s": 40.8,
-          "last_run": "2026-12-30T08:02:19Z",
+          "duration_s": 39.5,
+          "last_run": "2026-12-30T16:53:53Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T08:02:19Z",
+          "last_ok": "2026-12-30T16:53:53Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "gratka": {
-          "count": 1038,
-          "duration_s": 154.1,
-          "last_run": "2026-12-30T08:19:31Z",
+          "count": 1042,
+          "duration_s": 155.7,
+          "last_run": "2026-12-30T17:10:32Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T08:19:31Z",
+          "last_ok": "2026-12-30T17:10:32Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "nieruchomosci_online": {
-          "count": 1230,
-          "duration_s": 86.4,
-          "last_run": "2026-12-30T08:05:04Z",
+          "count": 1226,
+          "duration_s": 83.1,
+          "last_run": "2026-12-30T16:56:39Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T08:05:04Z",
+          "last_ok": "2026-12-30T16:56:39Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "olx": {
@@ -131,12 +131,12 @@
           "first_ok": "2026-10-14T09:56:12Z"
         },
         "otodom": {
-          "count": 561,
-          "duration_s": 34.1,
-          "last_run": "2026-12-30T07:59:19Z",
+          "count": 558,
+          "duration_s": 34.7,
+          "last_run": "2026-12-30T16:50:55Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T07:59:19Z",
+          "last_ok": "2026-12-30T16:50:55Z",
           "first_ok": "2026-10-14T10:18:10Z"
         }
       }
@@ -145,32 +145,32 @@
       "label": "Pokoje",
       "file": "pokoj.json",
       "first_run": "2026-10-14T09:56:12Z",
-      "last_run": "2026-12-30T07:58:01Z",
-      "total": 885,
-      "active": 627,
+      "last_run": "2026-12-30T16:49:40Z",
+      "total": 886,
+      "active": 628,
       "dup_groups": 4,
       "geo": {
         "dokładna": 648,
         "osiedle": 13,
-        "ulica": 224
+        "ulica": 225
       },
       "sources": {
         "gratka": {
           "count": 13,
-          "duration_s": 2.2,
-          "last_run": "2026-12-30T08:19:37Z",
+          "duration_s": 2.3,
+          "last_run": "2026-12-30T17:10:37Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T08:19:37Z",
+          "last_ok": "2026-12-30T17:10:37Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "nieruchomosci_online": {
           "count": 17,
-          "duration_s": 3.9,
-          "last_run": "2026-12-30T08:05:11Z",
+          "duration_s": 3.8,
+          "last_run": "2026-12-30T16:56:46Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T08:05:11Z",
+          "last_ok": "2026-12-30T16:56:46Z",
           "first_ok": "2026-10-14T10:18:10Z"
         },
         "olx": {
@@ -185,12 +185,12 @@
           "first_ok": "2026-10-14T09:56:12Z"
         },
         "otodom": {
-          "count": 90,
-          "duration_s": 6.1,
-          "last_run": "2026-12-30T07:59:28Z",
+          "count": 88,
+          "duration_s": 4.6,
+          "last_run": "2026-12-30T16:51:03Z",
           "status": "ok",
           "error": null,
-          "last_ok": "2026-12-30T07:59:28Z",
+          "last_ok": "2026-12-30T16:51:03Z",
           "first_ok": "2026-10-14T10:18:10Z"
         }
       }
